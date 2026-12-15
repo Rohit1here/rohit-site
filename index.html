@@ -1,0 +1,969 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Growth by Rohi — 35 Sales Calls in 35 Days or You Pay $0</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+          },
+          colors: {
+            obsidian: '#060608',
+            panel: '#0D0D11',
+            panelHover: '#13131A',
+            line: 'rgba(255,255,255,0.09)',
+            lineStrong: 'rgba(255,255,255,0.2)',
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    body {
+      background-color: #060608;
+      color: #FFFFFF;
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    .hero-glow {
+      background: radial-gradient(60% 40% at 50% 0%, rgba(255, 255, 255, 0.08) 0%, rgba(16, 185, 129, 0.05) 38%, rgba(6, 6, 8, 0) 100%);
+    }
+    .card-surface {
+      background: linear-gradient(180deg, rgba(255,255,255,0.04) 0%, rgba(255,255,255,0.015) 100%);
+      border: 1px solid rgba(255,255,255,0.09);
+    }
+    .card-surface:hover {
+      border-color: rgba(255,255,255,0.22);
+      background: linear-gradient(180deg, rgba(255,255,255,0.06) 0%, rgba(255,255,255,0.02) 100%);
+    }
+    input[type="range"] {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 100%;
+      height: 5px;
+      background: rgba(255, 255, 255, 0.14);
+      border-radius: 9999px;
+      outline: none;
+    }
+    input[type="range"]::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 18px;
+      height: 18px;
+      border-radius: 9999px;
+      background: #FFFFFF;
+      box-shadow: 0 0 12px rgba(255, 255, 255, 0.45);
+      cursor: pointer;
+    }
+    input[type="range"]::-moz-range-thumb {
+      width: 18px;
+      height: 18px;
+      border-radius: 9999px;
+      background: #FFFFFF;
+      border: none;
+      box-shadow: 0 0 12px rgba(255, 255, 255, 0.45);
+      cursor: pointer;
+    }
+    .tab-active {
+      background-color: #FFFFFF;
+      color: #060608;
+      border-color: #FFFFFF;
+    }
+    .tab-inactive {
+      background-color: transparent;
+      color: #A1A1AA;
+      border-color: rgba(255,255,255,0.12);
+    }
+    .tab-inactive:hover {
+      color: #FFFFFF;
+      border-color: rgba(255,255,255,0.3);
+    }
+  </style>
+</head>
+<body class="bg-obsidian text-white selection:bg-white selection:text-obsidian">
+
+  <!-- Minimal Floating Top Bar -->
+  <header class="sticky top-0 z-40 bg-obsidian/80 backdrop-blur-md border-b border-line">
+    <div class="max-w-5xl mx-auto px-5 h-16 flex items-center justify-between gap-4">
+      <a href="#top" class="flex items-center gap-2 font-bold tracking-tight text-base text-white whitespace-nowrap">
+        <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+        <span>Growth by Rohi</span>
+      </a>
+
+      <nav class="hidden sm:flex items-center gap-7 text-sm text-zinc-400">
+        <a href="#intent" class="hover:text-white transition-colors">How We Target</a>
+        <a href="#results" class="hover:text-white transition-colors">Results</a>
+        <a href="#offer" class="hover:text-white transition-colors">The Offer</a>
+        <a href="#calculator" class="hover:text-white transition-colors">ROI</a>
+        <a href="#faq" class="hover:text-white transition-colors">FAQ</a>
+      </nav>
+
+      <div class="flex items-center gap-2">
+        <a href="https://calendly.com/rohit-rohitgrows/discovery-call-main" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center px-4 py-2 rounded-full bg-white text-obsidian text-xs sm:text-sm font-semibold hover:bg-zinc-200 transition-colors whitespace-nowrap">
+          Book 15-min call &rarr;
+        </a>
+        <button id="mobile-menu-btn" type="button" aria-label="Toggle menu" class="sm:hidden inline-flex items-center justify-center w-9 h-9 rounded-full border border-line text-white">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-menu" class="hidden sm:hidden border-t border-line bg-obsidian px-5 py-3 space-y-2 text-sm">
+      <a href="#results" class="mobile-nav-link block py-1.5 text-zinc-400 hover:text-white">Results</a>
+      <a href="#offer" class="mobile-nav-link block py-1.5 text-zinc-400 hover:text-white">The Offer</a>
+      <a href="#calculator" class="mobile-nav-link block py-1.5 text-zinc-400 hover:text-white">ROI Calculator</a>
+      <a href="#faq" class="mobile-nav-link block py-1.5 text-zinc-400 hover:text-white">FAQ</a>
+    </div>
+  </header>
+
+  <main id="top" class="hero-glow">
+
+    <!-- HERO: Anevo-style Centered Bold-Type Offer + VSL Visual -->
+    <section class="max-w-4xl mx-auto px-5 pt-16 pb-16 sm:pt-24 sm:pb-24 text-center">
+      <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border border-line bg-white/[0.03] text-xs font-medium text-zinc-300 mb-7">
+        <span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>
+        Intent-Based B2B Outbound &middot; 100% Performance-Based &middot; Pay Per Show
+      </div>
+
+      <h1 class="text-4xl sm:text-6xl md:text-7xl font-black tracking-[-0.04em] leading-[1.03] text-white">
+        We'll book your next 35 sales calls in 35 days —
+        <span class="block text-transparent bg-clip-text bg-gradient-to-b from-white to-zinc-400">
+          or you pay $0.
+        </span>
+      </h1>
+
+      <p class="mt-6 text-base sm:text-xl text-zinc-300 max-w-2xl mx-auto leading-relaxed">
+        <strong class="text-white font-bold">100% performance-based, intent-driven cold email.</strong> We don't blast cold lists — we reach buyers already looking, and only charge when a qualified decision-maker shows up. <strong class="text-white font-semibold">You just get on the calls.</strong>
+      </p>
+
+      <div class="mt-8 flex flex-col sm:flex-row items-center justify-center gap-3.5">
+        <a href="https://calendly.com/rohit-rohitgrows/discovery-call-main" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto inline-flex items-center justify-center px-7 py-4 rounded-full bg-white text-obsidian text-sm sm:text-base font-bold hover:bg-zinc-200 transition-all shadow-[0_0_40px_rgba(255,255,255,0.18)]">
+          Book a 15-min discovery call &rarr;
+        </a>
+        <a href="#playbook" class="w-full sm:w-auto inline-flex items-center justify-center px-7 py-4 rounded-full border border-lineStrong text-white text-sm sm:text-base font-semibold hover:bg-white/[0.05] transition-colors">
+          Read the 1-page breakdown
+        </a>
+      </div>
+
+      <p class="mt-6 text-xs sm:text-sm text-zinc-500 font-medium">
+        300+ qualified calls booked &nbsp;&middot;&nbsp; 88 calls from 1 campaign &nbsp;&middot;&nbsp; $55,000 pipeline created &nbsp;&middot;&nbsp; 0.19% bounce rate
+      </p>
+
+    </section>
+
+    <!-- USP: INTENT-BASED OUTBOUND (NOT SPRAY & PRAY) -->
+    <section id="intent" class="max-w-5xl mx-auto px-5 py-16 sm:py-24 border-t border-line">
+      <div class="max-w-3xl">
+        <p class="text-xs font-bold uppercase tracking-[0.22em] text-emerald-400">Why It Works</p>
+        <h2 class="mt-3 text-3xl sm:text-5xl font-black tracking-[-0.04em] leading-[1.06] text-white">
+          We don't blast cold lists. We reach buyers already looking.
+        </h2>
+        <p class="mt-4 text-base text-zinc-400 leading-relaxed max-w-2xl">
+          Most agencies buy a random list of 50,000 contacts and blast generic emails. We identify businesses showing real buying signals right now — and our dedicated inbox managers reply in under 2 minutes the moment they raise their hand.
+        </p>
+      </div>
+
+      <div class="mt-10 grid grid-cols-1 md:grid-cols-2 gap-5">
+        <div class="card-surface rounded-2xl p-6 sm:p-7">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/[0.04] border border-line text-[11px] font-semibold text-zinc-300">
+            Example &middot; Calling &amp; Voice-Agent Agencies
+          </div>
+          <h3 class="mt-4 text-xl font-bold text-white">Catching businesses leaking inbound calls</h3>
+          <ul class="mt-4 space-y-2.5 text-sm text-zinc-400">
+            <li class="flex items-start gap-2.5"><span class="text-emerald-400 font-bold">&rarr;</span><span>Businesses actively spending on ads to get inbound leads</span></li>
+            <li class="flex items-start gap-2.5"><span class="text-emerald-400 font-bold">&rarr;</span><span>Recent Google reviews complaining <em>"nobody picked up the phone"</em></span></li>
+            <li class="flex items-start gap-2.5"><span class="text-emerald-400 font-bold">&rarr;</span><span>Companies actively hiring receptionists or front-desk staff</span></li>
+          </ul>
+        </div>
+
+        <div class="card-surface rounded-2xl p-6 sm:p-7">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/[0.04] border border-line text-[11px] font-semibold text-zinc-300">
+            Example &middot; CPA &amp; Accounting Firms (Yusuf CPA)
+          </div>
+          <h3 class="mt-4 text-xl font-bold text-white">Catching high-cash-flow firms needing accounting</h3>
+          <ul class="mt-4 space-y-2.5 text-sm text-zinc-400">
+            <li class="flex items-start gap-2.5"><span class="text-emerald-400 font-bold">&rarr;</span><span>High-cash-flow local businesses expanding their operations</span></li>
+            <li class="flex items-start gap-2.5"><span class="text-emerald-400 font-bold">&rarr;</span><span>Companies actively hiring CPAs, bookkeepers, or controllers</span></li>
+            <li class="flex items-start gap-2.5"><span class="text-emerald-400 font-bold">&rarr;</span><span>Verified decision-makers reached the exact week they need help</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="mt-5 card-surface rounded-2xl p-5 sm:p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+        <div class="flex items-center gap-3.5">
+          <div class="px-3 py-1.5 rounded-full bg-emerald-500/15 border border-emerald-500/30 text-emerald-400 text-xs font-bold whitespace-nowrap">
+            &lt; 2 min response
+          </div>
+          <p class="text-sm text-zinc-300">
+            <strong class="text-white">Dedicated inbox managers</strong> reply to positive responses in under 2 minutes — locking calls while prospects are still at their desk.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- RESULTS: Visual Dashboard Proof Cards + Real Screenshot Swap -->
+    <section id="results" class="max-w-5xl mx-auto px-5 py-16 sm:py-24 border-t border-line">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-6">
+        <div>
+          <p class="text-xs font-semibold uppercase tracking-[0.2em] text-emerald-400">Verified Proof</p>
+          <h2 class="mt-3 text-3xl sm:text-5xl font-extrabold tracking-[-0.03em] text-white">
+            Campaign dashboards, not claims.
+          </h2>
+          <p class="mt-2.5 text-sm text-zinc-400 max-w-xl">
+            Click any dashboard to enlarge it. You can also drop in your raw PNG screenshots directly onto any card to preview them live.
+          </p>
+        </div>
+
+        <div class="flex items-center gap-2 flex-wrap" role="tablist" aria-label="Filter results">
+          <button type="button" data-filter="all" class="filter-btn tab-active px-3.5 py-1.5 rounded-full text-xs font-semibold border transition-colors">
+            All (5)
+          </button>
+          <button type="button" data-filter="featured" class="filter-btn tab-inactive px-3.5 py-1.5 rounded-full text-xs font-semibold border transition-colors">
+            Case Studies (3)
+          </button>
+          <button type="button" data-filter="snapshot" class="filter-btn tab-inactive px-3.5 py-1.5 rounded-full text-xs font-semibold border transition-colors">
+            Campaigns (2)
+          </button>
+        </div>
+      </div>
+
+      <div id="results-grid" class="mt-10 grid grid-cols-1 md:grid-cols-2 gap-6">
+        <!-- Rendered by JS -->
+      </div>
+
+      <input id="screenshot-uploader" type="file" accept="image/*" class="hidden" />
+
+      <p class="mt-6 text-xs text-zinc-500">
+        Open and click rates show as N/A on live dashboards because tracking pixels and first-touch links are disabled to protect inbox placement.
+      </p>
+    </section>
+
+    <!-- ANEVO-STYLE VISUAL PROOF: Calendar + Positive Reply Inbox -->
+    <section class="max-w-5xl mx-auto px-5 py-16 sm:py-20 border-t border-line">
+      <div class="max-w-2xl">
+        <p class="text-xs font-semibold uppercase tracking-[0.2em] text-emerald-400">Inside The System</p>
+        <h2 class="mt-3 text-3xl sm:text-5xl font-extrabold tracking-[-0.03em] text-white">
+          Your calendar fills. Your inbox stays clean.
+        </h2>
+      </div>
+
+      <div class="mt-10 grid grid-cols-1 md:grid-cols-2 gap-6">
+        <!-- Visual 1: Booked Calendar UI -->
+        <div class="card-surface rounded-2xl p-5 sm:p-6">
+          <div class="flex items-center justify-between pb-4 border-b border-line">
+            <div>
+              <div class="text-xs font-semibold uppercase tracking-wider text-zinc-400">Calendar View</div>
+              <div class="text-sm font-bold text-white mt-0.5">Qualified Discovery Calls</div>
+            </div>
+            <span class="px-2.5 py-1 rounded-full text-[11px] font-semibold bg-emerald-500/15 text-emerald-400 border border-emerald-500/30">
+              35 calls / 35 days target
+            </span>
+          </div>
+
+          <div class="mt-4 space-y-2.5">
+            <div class="flex items-center justify-between gap-3 p-3 rounded-xl bg-obsidian border border-line">
+              <div class="flex items-center gap-3">
+                <div class="w-1 h-9 rounded-full bg-emerald-400"></div>
+                <div>
+                  <div class="text-sm font-semibold text-white">Discovery Call — Founder (B2B Agency)</div>
+                  <div class="text-xs text-zinc-500">Tue &middot; 10:00 – 10:30 AM &middot; ICP Verified</div>
+                </div>
+              </div>
+              <span class="text-[11px] font-semibold text-emerald-400">Confirmed</span>
+            </div>
+
+            <div class="flex items-center justify-between gap-3 p-3 rounded-xl bg-obsidian border border-line">
+              <div class="flex items-center gap-3">
+                <div class="w-1 h-9 rounded-full bg-emerald-400"></div>
+                <div>
+                  <div class="text-sm font-semibold text-white">Discovery Call — VP Growth (SaaS)</div>
+                  <div class="text-xs text-zinc-500">Thu &middot; 2:30 – 3:00 PM &middot; ICP Verified</div>
+                </div>
+              </div>
+              <span class="text-[11px] font-semibold text-emerald-400">Confirmed</span>
+            </div>
+
+            <div class="flex items-center justify-between gap-3 p-3 rounded-xl bg-obsidian border border-line">
+              <div class="flex items-center gap-3">
+                <div class="w-1 h-9 rounded-full bg-emerald-400"></div>
+                <div>
+                  <div class="text-sm font-semibold text-white">Discovery Call — Managing Partner</div>
+                  <div class="text-xs text-zinc-500">Fri &middot; 11:00 – 11:30 AM &middot; ICP Verified</div>
+                </div>
+              </div>
+              <span class="text-[11px] font-semibold text-emerald-400">Confirmed</span>
+            </div>
+          </div>
+          <p class="mt-3.5 text-[11px] text-zinc-500">Illustration of the 35-day calendar flow — you just show up and take the calls.</p>
+        </div>
+
+        <!-- Visual 2: Master Inbox Positive Reply Thread -->
+        <div class="card-surface rounded-2xl p-5 sm:p-6 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between pb-4 border-b border-line">
+              <div>
+                <div class="text-xs font-semibold uppercase tracking-wider text-zinc-400">Dedicated Inbox Managers</div>
+                <div class="text-sm font-bold text-white mt-0.5">Positive Replies Answered in Under 2 Minutes</div>
+              </div>
+              <span class="px-2.5 py-1 rounded-full text-[11px] font-semibold bg-white/10 text-white border border-lineStrong">
+                Interested
+              </span>
+            </div>
+
+            <div class="mt-4 space-y-3 text-xs sm:text-sm">
+              <div class="p-3.5 rounded-xl bg-obsidian border border-line text-zinc-400 leading-relaxed">
+                <div class="text-[11px] text-zinc-500 mb-1">Outbound &middot; Plain text, 0 links</div>
+                "Saw you're scaling outbound this quarter. We just booked 88 qualified calls for a similar B2B firm on pay-per-show — open to a quick 15-min chat?"
+              </div>
+
+              <div class="ml-6 p-3.5 rounded-xl bg-emerald-500/10 border border-emerald-500/30 text-white leading-relaxed">
+                <div class="flex items-center justify-between text-[11px] text-emerald-400 mb-1">
+                  <span>Prospect Reply</span>
+                  <span>Just now</span>
+                </div>
+                "Yes, definitely interested. Can we jump on a quick call Thursday afternoon?"
+              </div>
+
+              <div class="p-3 rounded-xl bg-obsidian border border-line text-zinc-300 text-xs flex items-center justify-between">
+                <span>Inbox manager replied in 1 min 40 sec &rarr; Call locked on calendar</span>
+                <span class="text-emerald-400 font-semibold">Booked</span>
+              </div>
+            </div>
+          </div>
+          <p class="mt-3.5 text-[11px] text-zinc-500">Illustrative reply workflow. You only see conversations that convert into qualified calls.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- THE OFFER: 100% Performance-Based -->
+    <section id="offer" class="max-w-5xl mx-auto px-5 py-16 sm:py-24 border-t border-line">
+      <div class="max-w-3xl">
+        <p class="text-xs font-bold uppercase tracking-[0.22em] text-emerald-400">100% Performance-Based</p>
+        <h2 class="mt-3 text-4xl sm:text-6xl font-black tracking-[-0.04em] leading-[1.04] text-white">
+          Only pay when they show up. You just get on the calls.
+        </h2>
+        <p class="mt-5 text-base sm:text-lg text-zinc-400 leading-relaxed max-w-2xl">
+          Zero retainers. Zero guesswork. I build the lists, write the emails, manage the inboxes, and book the meetings. If a prospect doesn't show up — or isn't qualified — you don't pay a cent.
+        </p>
+      </div>
+
+      <!-- Bold Performance Guarantee Banner -->
+      <div class="mt-10 rounded-2xl border border-emerald-500/30 bg-emerald-500/[0.06] p-6 sm:p-8 grid grid-cols-2 md:grid-cols-4 gap-5">
+        <div>
+          <div class="text-2xl sm:text-3xl font-black tracking-tight text-white">35 Calls</div>
+          <div class="mt-1 text-xs font-medium text-emerald-400">In 35 days or you pay $0</div>
+        </div>
+        <div>
+          <div class="text-2xl sm:text-3xl font-black tracking-tight text-white">$0</div>
+          <div class="mt-1 text-xs font-medium text-zinc-400">For no-shows</div>
+        </div>
+        <div>
+          <div class="text-2xl sm:text-3xl font-black tracking-tight text-white">$0</div>
+          <div class="mt-1 text-xs font-medium text-zinc-400">For unqualified calls</div>
+        </div>
+        <div>
+          <div class="text-2xl sm:text-3xl font-black tracking-tight text-white">100% DFY</div>
+          <div class="mt-1 text-xs font-medium text-zinc-400">You just get on calls</div>
+        </div>
+      </div>
+
+      <div class="mt-6 grid grid-cols-1 md:grid-cols-3 gap-5">
+        <div class="card-surface rounded-2xl p-6 sm:p-7">
+          <div class="text-xs font-bold text-zinc-500 tracking-widest">01</div>
+          <h3 class="mt-4 text-xl font-bold text-white">35 sales calls in 35 days — or $0</h3>
+          <p class="mt-2.5 text-sm text-zinc-400 leading-relaxed">
+            Decision-makers who match the exact ICP we lock in writing before a single email goes out.
+          </p>
+        </div>
+
+        <div class="card-surface rounded-2xl p-6 sm:p-7">
+          <div class="text-xs font-bold text-zinc-500 tracking-widest">02</div>
+          <h3 class="mt-4 text-xl font-bold text-white">No-shows &amp; bad fits are free</h3>
+          <p class="mt-2.5 text-sm text-zinc-400 leading-relaxed">
+            I only charge when a qualified buyer actually shows up on the call. If they miss it or don't fit your ICP, it's $0.
+          </p>
+        </div>
+
+        <div class="card-surface rounded-2xl p-6 sm:p-7">
+          <div class="text-xs font-bold text-zinc-500 tracking-widest">03</div>
+          <h3 class="mt-4 text-xl font-bold text-white">You just get on the calls</h3>
+          <p class="mt-2.5 text-sm text-zinc-400 leading-relaxed">
+            We handle buyer research, verification, plain-text copy, secondary domains, and under-2-minute reply management. You just show up and close.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLEEK DARK ROI CALCULATOR -->
+    <section id="calculator" class="max-w-5xl mx-auto px-5 py-16 sm:py-24 border-t border-line">
+      <div class="max-w-2xl">
+        <p class="text-xs font-semibold uppercase tracking-[0.2em] text-emerald-400">Pipeline Math</p>
+        <h2 class="mt-3 text-3xl sm:text-5xl font-extrabold tracking-[-0.03em] text-white">
+          What 35 calls in 35 days is worth to you.
+        </h2>
+      </div>
+
+      <div class="mt-10 grid grid-cols-1 md:grid-cols-12 gap-5">
+        <div class="md:col-span-7 card-surface rounded-2xl p-6 sm:p-8 space-y-7">
+          <div>
+            <div class="flex items-center justify-between text-sm mb-3">
+              <label for="calc-calls" class="text-zinc-300 font-medium">Qualified calls / 35 days</label>
+              <span id="val-calls" class="font-bold text-white">35 calls</span>
+            </div>
+            <input id="calc-calls" type="range" min="10" max="50" step="5" value="35" />
+          </div>
+
+          <div>
+            <div class="flex items-center justify-between text-sm mb-3">
+              <label for="calc-ltv" class="text-zinc-300 font-medium">Average client value (LTV)</label>
+              <span id="val-ltv" class="font-bold text-white">$10,000</span>
+            </div>
+            <input id="calc-ltv" type="range" min="2000" max="50000" step="1000" value="10000" />
+          </div>
+
+          <div>
+            <div class="flex items-center justify-between text-sm mb-3">
+              <label for="calc-close" class="text-zinc-300 font-medium">Your close rate</label>
+              <span id="val-close" class="font-bold text-white">20%</span>
+            </div>
+            <input id="calc-close" type="range" min="10" max="50" step="5" value="20" />
+          </div>
+        </div>
+
+        <div class="md:col-span-5 rounded-2xl p-6 sm:p-8 bg-white text-obsidian flex flex-col justify-between">
+          <div>
+            <div class="text-xs font-bold uppercase tracking-widest text-zinc-500">Projected Monthly Revenue</div>
+            <div id="out-revenue" class="mt-2 text-5xl font-black tracking-[-0.04em]">$70,000</div>
+
+            <div class="mt-6 pt-5 border-t border-zinc-200 space-y-3 text-sm">
+              <div class="flex items-center justify-between">
+                <span class="text-zinc-600">Pipeline added</span>
+                <span id="out-pipeline" class="font-bold">$100,000</span>
+              </div>
+              <div class="flex items-center justify-between">
+                <span class="text-zinc-600">Estimated deals closed</span>
+                <span id="out-deals" class="font-bold">2.0 deals</span>
+              </div>
+              <div class="flex items-center justify-between">
+                <span class="text-zinc-600">Upfront retainer</span>
+                <span class="font-bold text-emerald-700">$0</span>
+              </div>
+            </div>
+          </div>
+
+          <a href="https://calendly.com/rohit-rohitgrows/discovery-call-main" target="_blank" rel="noopener noreferrer" class="mt-7 inline-flex items-center justify-center w-full px-5 py-3.5 rounded-full bg-obsidian text-white text-sm font-bold hover:bg-zinc-800 transition-colors">
+            Book a 15-min discovery call &rarr;
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="max-w-3xl mx-auto px-5 py-16 sm:py-24 border-t border-line">
+      <div class="text-center">
+        <p class="text-xs font-semibold uppercase tracking-[0.2em] text-emerald-400">FAQ</p>
+        <h2 class="mt-3 text-3xl sm:text-5xl font-extrabold tracking-[-0.03em] text-white">
+          Straight answers.
+        </h2>
+      </div>
+
+      <div id="faq-list" class="mt-10 divide-y divide-line border-y border-line"></div>
+    </section>
+
+    <!-- FINAL CTA: BOOK 15-MIN DISCOVERY CALL + 1-PAGE BREAKDOWN LEAD MAGNET -->
+    <section id="playbook" class="max-w-3xl mx-auto px-5 pt-8 pb-24 space-y-6">
+      <!-- Primary Qualified Buyer CTA -->
+      <div class="card-surface rounded-3xl p-8 sm:p-11 text-center">
+        <p class="text-xs font-bold uppercase tracking-[0.22em] text-emerald-400">15-Min Discovery Call</p>
+        <h2 class="mt-3 text-3xl sm:text-5xl font-black tracking-[-0.04em] text-white">
+          Ready for 35 sales calls in 35 days?
+        </h2>
+        <p class="mt-4 text-sm sm:text-base text-zinc-400 max-w-xl mx-auto leading-relaxed">
+          100% performance-based. You only pay when a qualified buyer shows up. Best for B2B companies with <strong class="text-white">$3,000+ average deal sizes</strong>.
+        </p>
+        <div class="mt-7">
+          <a href="https://calendly.com/rohit-rohitgrows/discovery-call-main" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center px-8 py-4 rounded-full bg-white text-obsidian text-sm sm:text-base font-bold hover:bg-zinc-200 transition-all shadow-[0_0_40px_rgba(255,255,255,0.18)]">
+            Book Your 15-Min Discovery Call &rarr;
+          </a>
+        </div>
+        <p class="mt-4 text-xs text-zinc-500">15 min &middot; Zero obligation &middot; We'll tell you straight if your market is a fit</p>
+      </div>
+
+      <!-- Secondary Scalable Lead Magnet (Zero Manual Work, Zero Tech Jargon) -->
+      <div class="card-surface rounded-3xl p-7 sm:p-10">
+        <div class="max-w-xl">
+          <p class="text-xs font-semibold uppercase tracking-[0.2em] text-zinc-400">Not ready to book yet?</p>
+          <h3 class="mt-2 text-2xl sm:text-3xl font-extrabold tracking-[-0.03em] text-white">
+            Get the 1-Page B2B Client Acquisition Breakdown (Free)
+          </h3>
+          <p class="mt-2.5 text-sm text-zinc-400 leading-relaxed">
+            A 2-minute, plain-English guide showing how we find decision-makers who already need your service and turn them into booked sales calls — without paid ads.
+          </p>
+        </div>
+
+        <form id="plan-form" class="mt-6 grid grid-cols-1 sm:grid-cols-12 gap-3" novalidate>
+          <div class="sm:col-span-4">
+            <label for="f-name" class="sr-only">Your Name</label>
+            <input id="f-name" name="name" type="text" required placeholder="Your name" class="w-full px-4 py-3.5 rounded-xl border border-line bg-obsidian/80 text-sm text-white placeholder-zinc-500 focus:outline-none focus:border-white" />
+          </div>
+          <div class="sm:col-span-5">
+            <label for="f-email" class="sr-only">Work Email</label>
+            <input id="f-email" name="email" type="email" required placeholder="Work email" class="w-full px-4 py-3.5 rounded-xl border border-line bg-obsidian/80 text-sm text-white placeholder-zinc-500 focus:outline-none focus:border-white" />
+          </div>
+          <div class="sm:col-span-3">
+            <button type="submit" class="w-full h-full px-5 py-3.5 rounded-xl bg-white text-obsidian text-sm font-bold hover:bg-zinc-200 transition-colors whitespace-nowrap">
+              Unlock Guide &rarr;
+            </button>
+          </div>
+          <div id="form-error" class="hidden sm:col-span-12 text-xs text-red-400 bg-red-950/50 border border-red-900 rounded-xl px-4 py-2.5"></div>
+        </form>
+
+        <!-- Unlocked 1-Page Breakdown (Instant Value, Zero Manual Time for Rohit) -->
+        <div id="form-success" class="hidden mt-6 p-6 rounded-2xl border border-emerald-500/30 bg-obsidian">
+          <div class="flex items-center justify-between gap-3 flex-wrap">
+            <div class="text-xs font-bold uppercase tracking-widest text-emerald-400">Unlocked &middot; 1-Page Breakdown</div>
+            <button id="reset-form-btn" type="button" class="text-xs text-zinc-500 hover:text-white">Hide</button>
+          </div>
+          <h4 class="mt-2 text-lg font-bold text-white">
+            Welcome, <span id="confirm-name"></span> — here's how we book 35+ calls in 35 days:
+          </h4>
+          <div class="mt-4 space-y-3 text-sm text-zinc-300 leading-relaxed">
+            <p><strong class="text-white">1. Start with timing, not volume.</strong> Instead of messaging random companies, we only reach businesses already showing a clear need — like hiring for a role your service replaces, spending on ads, or expanding fast.</p>
+            <p><strong class="text-white">2. Short, plain-English messages.</strong> No flashy templates, no links, no spam triggers. Just a 3-sentence note written like one business owner messaging another.</p>
+            <p><strong class="text-white">3. Under-2-minute follow-up.</strong> When someone replies interested, our dedicated inbox managers answer within 2 minutes to lock a time directly onto your calendar while they're still looking at their phone.</p>
+          </div>
+          <div class="mt-5 pt-4 border-t border-line flex flex-wrap items-center justify-between gap-3">
+            <span class="text-xs text-zinc-400">Want us to run this for you on pay-per-show?</span>
+            <a id="calendly-launch" href="https://calendly.com/rohit-rohitgrows/discovery-call-main" target="_blank" rel="noopener noreferrer" class="inline-flex items-center px-5 py-2.5 rounded-full bg-white text-obsidian text-xs font-bold hover:bg-zinc-200 transition-colors">
+              Book 15-Min Discovery Call &rarr;
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Minimal Dark Footer -->
+  <footer class="border-t border-line">
+    <div class="max-w-5xl mx-auto px-5 py-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-zinc-500">
+      <div><span class="text-white font-semibold">Growth by Rohi</span> &middot; Run directly by Rohit</div>
+      <div class="flex items-center gap-4">
+        <a href="https://calendly.com/rohit-rohitgrows/discovery-call-main" target="_blank" rel="noopener noreferrer" class="hover:text-white transition-colors">Book 15-Min Call</a>
+        <span>&middot;</span>
+        <a href="mailto:rohit@growthbyrohi.com" class="hover:text-white transition-colors">rohit@growthbyrohi.com</a>
+        <span>&middot;</span>
+        <span>&copy; 2026 Growth by Rohi</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Campaign Proof Lightbox Modal -->
+  <div id="campaign-modal" class="hidden fixed inset-0 z-50 bg-black/85 backdrop-blur-sm flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="bg-panel border border-lineStrong rounded-2xl max-w-2xl w-full p-6 sm:p-7 shadow-2xl max-h-[90vh] overflow-y-auto">
+      <div class="flex items-start justify-between gap-4">
+        <div>
+          <div id="modal-tag" class="text-xs font-semibold uppercase tracking-widest text-emerald-400"></div>
+          <h3 id="modal-title" class="mt-1 text-2xl font-extrabold text-white"></h3>
+        </div>
+        <button id="modal-close" type="button" aria-label="Close modal" class="w-8 h-8 rounded-full border border-line flex items-center justify-center text-zinc-400 hover:text-white hover:border-white">
+          &times;
+        </button>
+      </div>
+
+      <div id="modal-visual" class="mt-5 rounded-xl overflow-hidden border border-line"></div>
+
+      <div id="modal-headline" class="mt-5 text-2xl font-black tracking-tight text-white"></div>
+      <p id="modal-desc" class="mt-2 text-sm text-zinc-400 leading-relaxed"></p>
+      <div id="modal-metrics" class="mt-5 grid grid-cols-2 sm:grid-cols-4 gap-3"></div>
+
+      <div class="mt-6 pt-5 border-t border-line flex flex-wrap items-center justify-between gap-3">
+        <button id="modal-swap-btn" type="button" class="inline-flex items-center px-4 py-2 rounded-full border border-lineStrong text-xs font-semibold text-zinc-300 hover:text-white hover:bg-white/[0.06] transition-colors">
+          Upload real screenshot for this card
+        </button>
+        <a id="modal-cta" href="https://calendly.com/rohit-rohitgrows/discovery-call-main" target="_blank" rel="noopener noreferrer" class="inline-flex items-center px-5 py-2.5 rounded-full bg-white text-obsidian text-xs font-bold hover:bg-zinc-200 transition-colors">
+          Book a 15-Min Call &rarr;
+        </a>
+      </div>
+    </div>
+  </div>
+
+
+  <script>
+    const CAMPAIGNS = [
+      {
+        id: 'het-competentiehuys',
+        type: 'featured',
+        tag: 'Employment Training · Netherlands',
+        title: 'Het Competentiehuys',
+        bigNumber: '88',
+        bigLabel: 'Qualified sales calls booked',
+        positivePct: 43.65,
+        sparkPoints: '0,44 25,38 50,30 75,26 100,18 125,14 150,10 175,8 200,6',
+        summary: 'Built a targeted Apollo + Clay lead list, wrote plain-text sequences, managed every reply, and booked decision-makers directly onto their calendar.',
+        metrics: [
+          { label: 'Emails sent', value: '45,838' },
+          { label: 'Positive replies', value: '189 (43.65%)' },
+          { label: 'Total replies', value: '433' },
+          { label: 'Bounce rate', value: '0.55%' }
+        ]
+      },
+      {
+        id: 'bookd-health',
+        type: 'featured',
+        tag: 'MedSpa Marketing Agency',
+        title: 'Bookd.health',
+        bigNumber: '$55K',
+        bigLabel: 'Pipeline · 3 calls in first 7 days',
+        positivePct: 38,
+        sparkPoints: '0,42 30,36 60,28 90,22 120,16 150,12 180,9 200,7',
+        summary: 'Built a Clay prospect list and ran plain-text outreach targeting budgeted MedSpa decision-makers, booking 3 qualified calls in week one.',
+        metrics: [
+          { label: 'Emails sent', value: '6,600' },
+          { label: 'Reply rate', value: '2.58%' },
+          { label: 'Opportunities', value: '8' },
+          { label: 'Pipeline value', value: '$55,000' }
+        ]
+      },
+      {
+        id: 'yusuf-cpa',
+        type: 'featured',
+        tag: 'CPA & Accounting · yusufcpa.ca',
+        title: 'Yusuf CPA',
+        bigNumber: '60',
+        bigLabel: 'Booked sales calls · 182 interested replies',
+        positivePct: 83.5,
+        sparkPoints: '0,46 35,34 70,22 105,16 140,12 175,9 200,6',
+        summary: 'Targeted high-cash-flow businesses and firms actively hiring CPAs — generating 182 interested replies and 60 booked sales calls with a 0.19% bounce rate.',
+        metrics: [
+          { label: 'Emails sent', value: '13,182' },
+          { label: 'Interested replies', value: '182' },
+          { label: 'Booked calls', value: '60' },
+          { label: 'Bounce rate', value: '0.19%' }
+        ]
+      },
+      {
+        id: 'campaign-b',
+        type: 'snapshot',
+        tag: 'Intent Outbound Sprint · Nov 22–23',
+        title: 'Campaign B',
+        bigNumber: '20',
+        bigLabel: 'Booked sales calls · 66 interested replies',
+        positivePct: 75.8,
+        sparkPoints: '0,44 40,35 80,26 120,18 160,12 200,8',
+        summary: 'Two-day intent-targeted send yielding 66 interested replies and 20 booked calls at a 0.20% bounce rate and 0 unsubscribes.',
+        metrics: [
+          { label: 'Emails sent', value: '7,018' },
+          { label: 'Interested replies', value: '66' },
+          { label: 'Booked calls', value: '20' },
+          { label: 'Bounce rate', value: '0.20%' }
+        ]
+      },
+      {
+        id: 'campaign-c',
+        type: 'snapshot',
+        tag: 'Multi-Step Intent Sequence',
+        title: 'Campaign C',
+        bigNumber: '22',
+        bigLabel: 'Booked sales calls · 64 opportunities ($15K)',
+        positivePct: 43.24,
+        sparkPoints: '0,45 35,37 70,30 105,21 140,16 175,11 200,7',
+        summary: '43.24% positive reply rate across 6,054 started sequences, producing 64 qualified opportunities and 22 booked calls.',
+        metrics: [
+          { label: 'Sequences started', value: '6,054' },
+          { label: 'Opportunities', value: '64 ($15K)' },
+          { label: 'Booked calls', value: '22' },
+          { label: 'Positive rate', value: '43.24%' }
+        ]
+      }
+    ];
+
+    const FAQS = [
+      {
+        q: 'What counts as a qualified call?',
+        a: 'A call that takes place with a decision-maker matching the exact ICP we agree on in writing before launch: industry, company size, job title, and location.'
+      },
+      {
+        q: 'What if a prospect doesn’t show up or we get zero calls?',
+        a: 'You pay $0. No-shows and off-ICP calls are free. If I book 6 qualified shows, you pay for 6. If I book none, you pay nothing.'
+      },
+      {
+        q: 'Could this hurt my main company domain?',
+        a: 'No. Your main domain is never touched. Campaigns run on separate secondary domains you own, at low volume per mailbox, with double-verified lists and plain-text emails.'
+      },
+      {
+        q: 'Do I need my own sending domains and mailboxes?',
+        a: 'Campaigns always run on separate secondary domains so your main domain stays completely untouched. If you don’t have them set up yet, we configure the entire sending infrastructure for you.'
+      },
+      {
+        q: 'Who runs my campaign and handles replies?',
+        a: 'I build your intent-based lists, write your copy (which you approve before launch), and oversee deliverability directly. Dedicated inbox managers monitor replies live and respond to every positive lead in under 2 minutes to book the call.'
+      }
+    ];
+
+    let activeFilter = 'all';
+    let openFaqIndex = 0;
+    let activeModalCampaignId = null;
+    let pendingUploadCampaignId = null;
+    const uploadedScreenshots = {};
+
+    function renderDashboardVisual(item, isLarge) {
+      if (uploadedScreenshots[item.id]) {
+        return `<img src="${uploadedScreenshots[item.id]}" alt="${item.title} dashboard screenshot" class="w-full h-auto ${isLarge ? 'max-h-[420px]' : 'h-48'} object-cover object-top" />`;
+      }
+      return `
+        <div class="bg-[#090A0E] p-4 ${isLarge ? 'sm:p-5' : ''} select-none">
+          <div class="flex items-center justify-between pb-3 border-b border-white/[0.07]">
+            <div class="flex items-center gap-1.5">
+              <span class="w-2 h-2 rounded-full bg-zinc-700"></span>
+              <span class="w-2 h-2 rounded-full bg-zinc-700"></span>
+              <span class="w-2 h-2 rounded-full bg-zinc-700"></span>
+              <span class="ml-2 text-[10px] font-medium text-zinc-400">Campaign Analytics &middot; ${item.title}</span>
+            </div>
+            <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[10px] font-semibold bg-emerald-500/15 text-emerald-400">
+              <span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span> Verified
+            </span>
+          </div>
+
+          <div class="mt-3.5 grid grid-cols-3 gap-2">
+            ${item.metrics.slice(0, 3).map(m => `
+              <div class="rounded-lg bg-white/[0.03] border border-white/[0.06] p-2.5">
+                <div class="text-[10px] text-zinc-500 truncate">${m.label}</div>
+                <div class="mt-0.5 text-xs sm:text-sm font-bold text-white truncate">${m.value}</div>
+              </div>
+            `).join('')}
+          </div>
+
+          <div class="mt-3.5 rounded-lg bg-white/[0.02] border border-white/[0.06] p-3">
+            <div class="flex items-center justify-between text-[10px] text-zinc-400 mb-2">
+              <span>Reply &amp; Positive Momentum</span>
+              <span class="text-emerald-400 font-semibold">${item.bigNumber} &middot; ${item.metrics[3].value} ${item.metrics[3].label.toLowerCase()}</span>
+            </div>
+            <svg viewBox="0 0 200 50" class="w-full h-11 overflow-visible" preserveAspectRatio="none">
+              <defs>
+                <linearGradient id="grad-${item.id}-${isLarge ? 'lg' : 'sm'}" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#34D399" stop-opacity="0.35" />
+                  <stop offset="100%" stop-color="#34D399" stop-opacity="0" />
+                </linearGradient>
+              </defs>
+              <polygon points="${item.sparkPoints} 200,50 0,50" fill="url(#grad-${item.id}-${isLarge ? 'lg' : 'sm'})" />
+              <polyline points="${item.sparkPoints}" fill="none" stroke="#34D399" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </div>
+        </div>
+      `;
+    }
+
+    function renderResults() {
+      const grid = document.getElementById('results-grid');
+      const items = activeFilter === 'all' ? CAMPAIGNS : CAMPAIGNS.filter(c => c.type === activeFilter);
+
+      grid.innerHTML = items.map(item => `
+        <div class="card-surface rounded-2xl overflow-hidden flex flex-col justify-between transition-all group">
+          <div>
+            <button type="button" data-campaign-id="${item.id}" class="open-proof-btn block w-full text-left border-b border-line focus:outline-none relative">
+              ${renderDashboardVisual(item, false)}
+              <span class="absolute bottom-2.5 right-2.5 px-2.5 py-1 rounded-full bg-obsidian/85 border border-lineStrong text-[10px] font-semibold text-zinc-200 opacity-90 group-hover:opacity-100">
+                Click to zoom
+              </span>
+            </button>
+
+            <div class="p-6">
+              <div class="flex items-center justify-between gap-2">
+                <span class="text-xs font-medium text-zinc-400">${item.tag}</span>
+                <button type="button" data-upload-id="${item.id}" class="swap-shot-btn text-[11px] font-medium text-zinc-500 hover:text-white underline underline-offset-4">
+                  ${uploadedScreenshots[item.id] ? 'Change PNG' : 'Upload PNG'}
+                </button>
+              </div>
+              <div class="mt-3 flex items-baseline gap-3 flex-wrap">
+                <span class="text-4xl font-black tracking-[-0.04em] text-white">${item.bigNumber}</span>
+                <span class="text-sm font-semibold text-emerald-400">${item.bigLabel}</span>
+              </div>
+              <div class="mt-3 text-base font-bold text-white">${item.title}</div>
+              <p class="mt-1.5 text-sm text-zinc-400 leading-relaxed">${item.summary}</p>
+            </div>
+          </div>
+        </div>
+      `).join('');
+
+      grid.querySelectorAll('.open-proof-btn').forEach(btn => {
+        btn.addEventListener('click', () => openCampaignModal(btn.dataset.campaignId));
+      });
+      grid.querySelectorAll('.swap-shot-btn').forEach(btn => {
+        btn.addEventListener('click', () => triggerScreenshotUpload(btn.dataset.uploadId));
+      });
+    }
+
+    const uploader = document.getElementById('screenshot-uploader');
+    function triggerScreenshotUpload(campaignId) {
+      pendingUploadCampaignId = campaignId;
+      uploader.value = '';
+      uploader.click();
+    }
+
+    uploader.addEventListener('change', (e) => {
+      const file = e.target.files && e.target.files[0];
+      if (!file || !pendingUploadCampaignId) return;
+      const reader = new FileReader();
+      reader.onload = (ev) => {
+        uploadedScreenshots[pendingUploadCampaignId] = ev.target.result;
+        renderResults();
+        if (activeModalCampaignId === pendingUploadCampaignId && !modal.classList.contains('hidden')) {
+          openCampaignModal(activeModalCampaignId);
+        }
+      };
+      reader.readAsDataURL(file);
+    });
+
+    document.querySelectorAll('.filter-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        activeFilter = btn.dataset.filter;
+        document.querySelectorAll('.filter-btn').forEach(b => {
+          const isActive = b.dataset.filter === activeFilter;
+          b.classList.toggle('tab-active', isActive);
+          b.classList.toggle('tab-inactive', !isActive);
+        });
+        renderResults();
+      });
+    });
+
+    const modal = document.getElementById('campaign-modal');
+    function openCampaignModal(id) {
+      const item = CAMPAIGNS.find(c => c.id === id);
+      if (!item) return;
+      activeModalCampaignId = id;
+      document.getElementById('modal-tag').textContent = item.tag;
+      document.getElementById('modal-title').textContent = item.title;
+      document.getElementById('modal-visual').innerHTML = renderDashboardVisual(item, true);
+      document.getElementById('modal-headline').textContent = `${item.bigNumber} — ${item.bigLabel}`;
+      document.getElementById('modal-desc').textContent = item.summary;
+      document.getElementById('modal-metrics').innerHTML = item.metrics.map(m => `
+        <div class="p-3 rounded-xl bg-obsidian border border-line">
+          <div class="text-base font-bold text-white">${m.value}</div>
+          <div class="text-[11px] text-zinc-400 mt-0.5">${m.label}</div>
+        </div>
+      `).join('');
+      modal.classList.remove('hidden');
+    }
+
+    function closeCampaignModal() {
+      modal.classList.add('hidden');
+    }
+
+    document.getElementById('modal-close').addEventListener('click', closeCampaignModal);
+    document.getElementById('modal-cta').addEventListener('click', closeCampaignModal);
+    document.getElementById('modal-swap-btn').addEventListener('click', () => {
+      if (activeModalCampaignId) triggerScreenshotUpload(activeModalCampaignId);
+    });
+    modal.addEventListener('click', (e) => { if (e.target === modal) closeCampaignModal(); });
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        closeCampaignModal();
+      }
+    });
+
+    // Calculator
+    const calcCalls = document.getElementById('calc-calls');
+    const calcLtv = document.getElementById('calc-ltv');
+    const calcClose = document.getElementById('calc-close');
+
+    function formatUSD(n) {
+      return '$' + Math.round(n).toLocaleString('en-US');
+    }
+
+    function updateCalculator() {
+      const calls = Number(calcCalls.value) || 0;
+      const ltv = Number(calcLtv.value) || 0;
+      const closePct = Number(calcClose.value) || 0;
+
+      const deals = calls * (closePct / 100);
+      const pipeline = calls * ltv;
+      const revenue = deals * ltv;
+
+      document.getElementById('val-calls').textContent = `${calls} calls`;
+      document.getElementById('val-ltv').textContent = formatUSD(ltv);
+      document.getElementById('val-close').textContent = `${closePct}%`;
+
+      document.getElementById('out-revenue').textContent = formatUSD(revenue);
+      document.getElementById('out-pipeline').textContent = formatUSD(pipeline);
+      document.getElementById('out-deals').textContent = `${deals.toFixed(1)} deals`;
+    }
+
+    [calcCalls, calcLtv, calcClose].forEach(el => el.addEventListener('input', updateCalculator));
+
+    function renderFaqs() {
+      const list = document.getElementById('faq-list');
+      list.innerHTML = FAQS.map((item, idx) => {
+        const isOpen = idx === openFaqIndex;
+        return `
+          <div>
+            <button type="button" data-faq-idx="${idx}" class="faq-toggle w-full py-5 text-left flex items-center justify-between gap-4 hover:text-white transition-colors">
+              <span class="text-base font-semibold text-white">${item.q}</span>
+              <span class="text-xl text-zinc-400 shrink-0">${isOpen ? '&minus;' : '+'}</span>
+            </button>
+            <div class="${isOpen ? 'block' : 'hidden'} pb-5 text-sm text-zinc-400 leading-relaxed">
+              ${item.a}
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      list.querySelectorAll('.faq-toggle').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const idx = Number(btn.dataset.faqIdx);
+          openFaqIndex = openFaqIndex === idx ? -1 : idx;
+          renderFaqs();
+        });
+      });
+    }
+
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    mobileMenuBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+    document.querySelectorAll('.mobile-nav-link').forEach(link => {
+      link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+    });
+
+    const planForm = document.getElementById('plan-form');
+    const formError = document.getElementById('form-error');
+    const formSuccess = document.getElementById('form-success');
+
+    planForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = document.getElementById('f-name').value.trim();
+      const email = document.getElementById('f-email').value.trim();
+
+      if (!name || !email || !email.includes('@')) {
+        formError.textContent = 'Please enter your name and a valid work email to unlock the 1-page breakdown.';
+        formError.classList.remove('hidden');
+        return;
+      }
+
+      formError.classList.add('hidden');
+      document.getElementById('confirm-name').textContent = name;
+      document.getElementById('calendly-launch').href = `https://calendly.com/rohit-rohitgrows/discovery-call-main?name=${encodeURIComponent(name)}&email=${encodeURIComponent(email)}`;
+      planForm.classList.add('hidden');
+      formSuccess.classList.remove('hidden');
+    });
+
+    document.getElementById('reset-form-btn').addEventListener('click', () => {
+      formSuccess.classList.add('hidden');
+      planForm.classList.remove('hidden');
+    });
+
+    renderResults();
+    updateCalculator();
+    renderFaqs();
+  </script>
+</body>
+</html>
